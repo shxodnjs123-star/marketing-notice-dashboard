@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-04 14:59:26 KST",
+  "updated_at": "2026-12-05 15:54:45 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "bf13462a9447387d270f",
+      "title": "검색광고 '반응수' 지표 제공 종료 안내 new 공통 2026-12-04",
+      "category": "",
+      "date": "2026-12-04",
+      "url": "https://ads.naver.com/notice/35877?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "c71cc78205f3c293556f",
@@ -5926,26 +5936,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-04T14:51:16.379438+09:00",
-      "last_success": "2026-12-04T14:51:16.379438+09:00"
+      "checked_at": "2026-12-05T15:46:43.106173+09:00",
+      "last_success": "2026-12-05T15:46:43.106173+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-04T14:59:18.282641+09:00",
-      "last_success": "2026-12-04T14:59:18.282641+09:00"
+      "checked_at": "2026-12-05T15:54:38.603506+09:00",
+      "last_success": "2026-12-05T15:54:38.603506+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-04T14:59:22.466450+09:00",
-      "last_success": "2026-12-04T14:59:22.466450+09:00"
+      "checked_at": "2026-12-05T15:54:42.328010+09:00",
+      "last_success": "2026-12-05T15:54:42.328010+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-04T14:59:26.103531+09:00",
-      "last_success": "2026-12-04T14:59:26.103531+09:00"
+      "checked_at": "2026-12-05T15:54:45.843231+09:00",
+      "last_success": "2026-12-05T15:54:45.843231+09:00"
     },
     "KAKAO": {
       "mode": "manual",
