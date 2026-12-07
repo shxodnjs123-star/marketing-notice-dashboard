@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07 16:12:38 KST",
+  "updated_at": "2026-12-08 01:56:47 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "de86421f564f0d3cf73c",
+      "title": "네이버쇼핑 카테고리 개편에 따른 캠페인 점검 권장 안내 (12/14~18) new 공통 2026-12-07",
+      "category": "",
+      "date": "2026-12-07",
+      "url": "https://ads.naver.com/notice/35836?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "0a0d716eeda6eb3eaa73",
+      "title": "네이버 '신제품검색' 202701회차 1개 키워드그룹 추가 안내 new 검색광고 2026-12-07",
+      "category": "",
+      "date": "2026-12-07",
+      "url": "https://ads.naver.com/notice/35957?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "bf13462a9447387d270f",
@@ -5946,26 +5966,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-07T16:04:04.695828+09:00",
-      "last_success": "2026-12-07T16:04:04.695828+09:00"
+      "checked_at": "2026-12-08T01:49:38.158133+09:00",
+      "last_success": "2026-12-08T01:49:38.158133+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-07T16:12:29.920854+09:00",
-      "last_success": "2026-12-07T16:12:29.920854+09:00"
+      "checked_at": "2026-12-08T01:56:40.729027+09:00",
+      "last_success": "2026-12-08T01:56:40.729027+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-07T16:12:34.413428+09:00",
-      "last_success": "2026-12-07T16:12:34.413428+09:00"
+      "checked_at": "2026-12-08T01:56:44.503800+09:00",
+      "last_success": "2026-12-08T01:56:44.503800+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-07T16:12:38.935334+09:00",
-      "last_success": "2026-12-07T16:12:38.935334+09:00"
+      "checked_at": "2026-12-08T01:56:47.795666+09:00",
+      "last_success": "2026-12-08T01:56:47.795666+09:00"
     },
     "KAKAO": {
       "mode": "manual",
