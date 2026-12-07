@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 23:25:21 KST",
+  "updated_at": "2026-12-07 16:12:38 KST",
   "notices": [
     {
       "platform": "NAVER",
@@ -1572,6 +1572,16 @@
       "platform": "NAVER",
       "id": "b8f00eba4df620ecfd7d",
       "title": "중요 (수정4) 네이버 디지털옥외광고 10~12월 광고비 100% 환급 이벤트 디지털옥외광고 2026-10-02",
+      "category": "",
+      "date": "2026-10-02",
+      "url": "https://ads.naver.com/notice/34573?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "357814f517af016fe784",
+      "title": "중요 (수정5) 네이버 디지털옥외광고 10~12월 광고비 100% 환급 이벤트 디지털옥외광고 2026-10-02",
       "category": "",
       "date": "2026-10-02",
       "url": "https://ads.naver.com/notice/34573?searchValue=&page=1",
@@ -5936,26 +5946,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-06T23:18:20.572000+09:00",
-      "last_success": "2026-12-06T23:18:20.572000+09:00"
+      "checked_at": "2026-12-07T16:04:04.695828+09:00",
+      "last_success": "2026-12-07T16:04:04.695828+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-06T23:25:13.890373+09:00",
-      "last_success": "2026-12-06T23:25:13.890373+09:00"
+      "checked_at": "2026-12-07T16:12:29.920854+09:00",
+      "last_success": "2026-12-07T16:12:29.920854+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-06T23:25:18.142586+09:00",
-      "last_success": "2026-12-06T23:25:18.142586+09:00"
+      "checked_at": "2026-12-07T16:12:34.413428+09:00",
+      "last_success": "2026-12-07T16:12:34.413428+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-06T23:25:21.675844+09:00",
-      "last_success": "2026-12-06T23:25:21.675844+09:00"
+      "checked_at": "2026-12-07T16:12:38.935334+09:00",
+      "last_success": "2026-12-07T16:12:38.935334+09:00"
     },
     "KAKAO": {
       "mode": "manual",
