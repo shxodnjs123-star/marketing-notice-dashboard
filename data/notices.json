@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-10 03:54:31 KST",
+  "updated_at": "2026-12-10 22:52:08 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "ef9653b46944d91b6b60",
+      "title": "플레이스검색광고 자동차 정비소 특화 목록 신규 노출 안내 new 검색광고 2026-12-10",
+      "category": "",
+      "date": "2026-12-10",
+      "url": "https://ads.naver.com/notice/35833?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "1f79510cfd701d59848f",
+      "title": "파워링크 파비콘 UI 변경 테스트 안내 new 공통 2026-12-10",
+      "category": "",
+      "date": "2026-12-10",
+      "url": "https://ads.naver.com/notice/35996?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "00fbd956a7e5cc07b61f",
+      "title": "(수정) [ADVoost 쇼핑/쇼핑검색광고] 네이버플러스 스토어 검색결과 및 모바일 통합검색 '멤버십 혜택 블록' 신규 광고 영역 노출 안내 new 공통 2026-12-10",
+      "category": "",
+      "date": "2026-12-10",
+      "url": "https://ads.naver.com/notice/35672?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "b795623edbbaf81c7356",
@@ -73,11 +103,31 @@
     },
     {
       "platform": "NAVER",
+      "id": "885bdeab97089a098b45",
+      "title": "플레이스검색광고 음식점 업종 목록형 업체 검색 결과 개편 정식 적용 안내 검색광고 2026-12-03",
+      "category": "",
+      "date": "2026-12-03",
+      "url": "https://ads.naver.com/notice/35738?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
       "id": "83bf136467938cd492b6",
       "title": "네이버페이 시스템 점검에 따른 네이버 광고 영향 안내 (12/5) new 공통 2026-12-03",
       "category": "",
       "date": "2026-12-03",
       "url": "https://ads.naver.com/notice/35882?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "58790a147b7ffe20e558",
+      "title": "[ADVoost 쇼핑/쇼핑검색광고] 네이버 PC 메인 쇼핑블록 '홀리데이+세일' 탭 운영 안내 공통 2026-12-03",
+      "category": "",
+      "date": "2026-12-03",
+      "url": "https://ads.naver.com/notice/35824?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -5986,26 +6036,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-10T03:46:59.933361+09:00",
-      "last_success": "2026-12-10T03:46:59.933361+09:00"
+      "checked_at": "2026-12-10T22:43:42.950255+09:00",
+      "last_success": "2026-12-10T22:43:42.950255+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-10T03:54:25.817753+09:00",
-      "last_success": "2026-12-10T03:54:25.817753+09:00"
+      "checked_at": "2026-12-10T22:52:01.008785+09:00",
+      "last_success": "2026-12-10T22:52:01.008785+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-10T03:54:27.726750+09:00",
-      "last_success": "2026-12-10T03:54:27.726750+09:00"
+      "checked_at": "2026-12-10T22:52:04.941566+09:00",
+      "last_success": "2026-12-10T22:52:04.941566+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-10T03:54:31.106815+09:00",
-      "last_success": "2026-12-10T03:54:31.106815+09:00"
+      "checked_at": "2026-12-10T22:52:08.260785+09:00",
+      "last_success": "2026-12-10T22:52:08.260785+09:00"
     },
     "KAKAO": {
       "mode": "manual",
