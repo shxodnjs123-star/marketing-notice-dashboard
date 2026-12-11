@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 05:52:21 KST",
+  "updated_at": "2026-12-11 23:21:52 KST",
   "notices": [
     {
       "platform": "NAVER",
@@ -35,6 +35,16 @@
       "platform": "NAVER",
       "id": "b795623edbbaf81c7356",
       "title": "애즈 어시스턴트, 성과 조회부터 원인 분석·개선 제안까지 기능 확대 안내 new 공통 2026-12-09",
+      "category": "",
+      "date": "2026-12-09",
+      "url": "https://ads.naver.com/notice/35979?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "527c10b627ad6a98181d",
+      "title": "중요 애즈 어시스턴트, 성과 조회부터 원인 분석·개선 제안까지 기능 확대 안내 new 공통 2026-12-09",
       "category": "",
       "date": "2026-12-09",
       "url": "https://ads.naver.com/notice/35979?searchValue=&page=1",
@@ -83,6 +93,16 @@
     },
     {
       "platform": "NAVER",
+      "id": "26164290ab8393b9e2d4",
+      "title": "검색광고 '반응수' 지표 제공 종료 안내 공통 2026-12-04",
+      "category": "",
+      "date": "2026-12-04",
+      "url": "https://ads.naver.com/notice/35877?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
       "id": "c71cc78205f3c293556f",
       "title": "플레이스검색광고 미용실·네일샵 업종 place+ 라벨 · connect+ 혜택 추가 안내 new 검색광고 2026-12-03",
       "category": "",
@@ -118,6 +138,16 @@
       "category": "",
       "date": "2026-12-03",
       "url": "https://ads.naver.com/notice/35882?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "5f2c5440768861bb0c49",
+      "title": "플레이스검색광고 음식점 업종 신규 UI 적용 검색어 확대 안내 검색광고 2026-12-03",
+      "category": "",
+      "date": "2026-12-03",
+      "url": "https://ads.naver.com/notice/35680?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -6036,26 +6066,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-11T05:43:58.055246+09:00",
-      "last_success": "2026-12-11T05:43:58.055246+09:00"
+      "checked_at": "2026-12-11T23:14:19.912961+09:00",
+      "last_success": "2026-12-11T23:14:19.912961+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-11T05:52:15.313315+09:00",
-      "last_success": "2026-12-11T05:52:15.313315+09:00"
+      "checked_at": "2026-12-11T23:21:45.551965+09:00",
+      "last_success": "2026-12-11T23:21:45.551965+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-11T05:52:18.382970+09:00",
-      "last_success": "2026-12-11T05:52:18.382970+09:00"
+      "checked_at": "2026-12-11T23:21:49.434074+09:00",
+      "last_success": "2026-12-11T23:21:49.434074+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-11T05:52:21.742971+09:00",
-      "last_success": "2026-12-11T05:52:21.742971+09:00"
+      "checked_at": "2026-12-11T23:21:52.807201+09:00",
+      "last_success": "2026-12-11T23:21:52.807201+09:00"
     },
     "KAKAO": {
       "mode": "manual",
