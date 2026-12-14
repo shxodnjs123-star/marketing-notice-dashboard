@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14 04:58:52 KST",
+  "updated_at": "2026-12-14 22:17:07 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "cec57c9f8bf206d558e8",
+      "title": "네이버 '신제품검색' 202702회차 2개 키워드그룹 추가 안내 new 검색광고 2026-12-14",
+      "category": "",
+      "date": "2026-12-14",
+      "url": "https://ads.naver.com/notice/36115?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "9446a2d442f5b9aa3606",
+      "title": "[쇼핑검색광고/ADVoost 쇼핑] 네이버 홈삼선 확장영역 지면 노출 확대 new 공통 2026-12-14",
+      "category": "",
+      "date": "2026-12-14",
+      "url": "https://ads.naver.com/notice/36064?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "ef9653b46944d91b6b60",
@@ -65,6 +85,26 @@
       "platform": "NAVER",
       "id": "de86421f564f0d3cf73c",
       "title": "네이버쇼핑 카테고리 개편에 따른 캠페인 점검 권장 안내 (12/14~18) new 공통 2026-12-07",
+      "category": "",
+      "date": "2026-12-07",
+      "url": "https://ads.naver.com/notice/35836?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "99e1c49314b03044135b",
+      "title": "네이버 '신제품검색' 202701회차 1개 키워드그룹 추가 안내 검색광고 2026-12-07",
+      "category": "",
+      "date": "2026-12-07",
+      "url": "https://ads.naver.com/notice/35957?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "0eaa5fddc741b79f4171",
+      "title": "네이버쇼핑 카테고리 개편에 따른 캠페인 점검 권장 안내 (12/14~18) 공통 2026-12-07",
       "category": "",
       "date": "2026-12-07",
       "url": "https://ads.naver.com/notice/35836?searchValue=&page=1",
@@ -6066,26 +6106,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-14T04:51:07.615591+09:00",
-      "last_success": "2026-12-14T04:51:07.615591+09:00"
+      "checked_at": "2026-12-14T22:09:25.269063+09:00",
+      "last_success": "2026-12-14T22:09:25.269063+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-14T04:58:47.370609+09:00",
-      "last_success": "2026-12-14T04:58:47.370609+09:00"
+      "checked_at": "2026-12-14T22:17:01.279431+09:00",
+      "last_success": "2026-12-14T22:17:01.279431+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-14T04:58:49.137691+09:00",
-      "last_success": "2026-12-14T04:58:49.137691+09:00"
+      "checked_at": "2026-12-14T22:17:04.526579+09:00",
+      "last_success": "2026-12-14T22:17:04.526579+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-14T04:58:52.700220+09:00",
-      "last_success": "2026-12-14T04:58:52.700220+09:00"
+      "checked_at": "2026-12-14T22:17:07.956929+09:00",
+      "last_success": "2026-12-14T22:17:07.956929+09:00"
     },
     "KAKAO": {
       "mode": "manual",
