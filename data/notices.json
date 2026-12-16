@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16 10:08:09 KST",
+  "updated_at": "2026-12-16 20:32:00 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "c2ecd8227d677855a173",
+      "title": "(복구완료 / 수정2)일부 파워링크 광고 노출 오류 안내 new 검색광고 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36151?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "6f883cd5fdb9c526de72",
+      "title": "[디스플레이 광고] 쇼핑 고객 확장 캠페인 네이티브 이미지 소재 운영 종료 예정 및 다이내믹 소재 전환 안내 new 디스플레이 광고 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36138?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "34045f8497e20850d6c0",
@@ -8,6 +28,16 @@
       "category": "",
       "date": "2026-12-16",
       "url": "https://ads.naver.com/notice/36113?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "3303e01a61219158f27a",
+      "title": "[안내] 네이버 메인 우리동네판 종료에 따른 지역소상공인광고 노출 지면 변경 안내 new 공통 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36144?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -73,11 +103,31 @@
     },
     {
       "platform": "NAVER",
+      "id": "993d6852b4ec542b0fa6",
+      "title": "중요 애즈 어시스턴트, 성과 조회부터 원인 분석·개선 제안까지 기능 확대 안내 공통 2026-12-09",
+      "category": "",
+      "date": "2026-12-09",
+      "url": "https://ads.naver.com/notice/35979?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
       "id": "527c10b627ad6a98181d",
       "title": "중요 애즈 어시스턴트, 성과 조회부터 원인 분석·개선 제안까지 기능 확대 안내 new 공통 2026-12-09",
       "category": "",
       "date": "2026-12-09",
       "url": "https://ads.naver.com/notice/35979?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "0ac44c954c91cc4ec037",
+      "title": "플레이스검색광고 광고그룹 등록 시 '선택업체 예상 노출 키워드' 영역 제공 종료 안내 검색광고 2026-12-09",
+      "category": "",
+      "date": "2026-12-09",
+      "url": "https://ads.naver.com/notice/35907?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -6116,26 +6166,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-16T10:00:44.758556+09:00",
-      "last_success": "2026-12-16T10:00:44.758556+09:00"
+      "checked_at": "2026-12-16T20:23:53.907990+09:00",
+      "last_success": "2026-12-16T20:23:53.907990+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-16T10:08:01.769227+09:00",
-      "last_success": "2026-12-16T10:08:01.769227+09:00"
+      "checked_at": "2026-12-16T20:31:52.902461+09:00",
+      "last_success": "2026-12-16T20:31:52.902461+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-16T10:08:04.826086+09:00",
-      "last_success": "2026-12-16T10:08:04.826086+09:00"
+      "checked_at": "2026-12-16T20:31:56.268096+09:00",
+      "last_success": "2026-12-16T20:31:56.268096+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-16T10:08:09.240644+09:00",
-      "last_success": "2026-12-16T10:08:09.240644+09:00"
+      "checked_at": "2026-12-16T20:32:00.455525+09:00",
+      "last_success": "2026-12-16T20:32:00.455525+09:00"
     },
     "KAKAO": {
       "mode": "manual",
