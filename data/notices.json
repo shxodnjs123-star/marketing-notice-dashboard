@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-16 04:06:52 KST",
+  "updated_at": "2026-12-16 10:08:09 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "34045f8497e20850d6c0",
+      "title": "[디스플레이 광고] 스마트채널 이미지 배너(750×280) 소재 노출 종료 안내 new 공통 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36113?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "cec57c9f8bf206d558e8",
@@ -6106,26 +6116,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-16T03:58:32.627979+09:00",
-      "last_success": "2026-12-16T03:58:32.627979+09:00"
+      "checked_at": "2026-12-16T10:00:44.758556+09:00",
+      "last_success": "2026-12-16T10:00:44.758556+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-16T04:06:44.928829+09:00",
-      "last_success": "2026-12-16T04:06:44.928829+09:00"
+      "checked_at": "2026-12-16T10:08:01.769227+09:00",
+      "last_success": "2026-12-16T10:08:01.769227+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-16T04:06:49.668487+09:00",
-      "last_success": "2026-12-16T04:06:49.668487+09:00"
+      "checked_at": "2026-12-16T10:08:04.826086+09:00",
+      "last_success": "2026-12-16T10:08:04.826086+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-16T04:06:52.754295+09:00",
-      "last_success": "2026-12-16T04:06:52.754295+09:00"
+      "checked_at": "2026-12-16T10:08:09.240644+09:00",
+      "last_success": "2026-12-16T10:08:09.240644+09:00"
     },
     "KAKAO": {
       "mode": "manual",
