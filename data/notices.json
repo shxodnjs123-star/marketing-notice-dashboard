@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-18 13:42:45 KST",
+  "updated_at": "2026-12-18 20:12:58 KST",
   "notices": [
     {
       "platform": "NAVER",
       "id": "8343aade57cfacd17dfa",
       "title": "[안내] 네이버 비즈니스 아이디 출시에 따른 네이버애즈 지원 안내 (2026년 12월 16일 출시) new 공통 2026-12-17",
+      "category": "",
+      "date": "2026-12-17",
+      "url": "https://ads.naver.com/notice/35978?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "06121858f934ce5e6ca6",
+      "title": "[안내] 네이버 비즈니스 아이디 출시에 따른 네이버애즈 지원 안내 (2026년 12월 16일 출시) new 전체 2026-12-17",
       "category": "",
       "date": "2026-12-17",
       "url": "https://ads.naver.com/notice/35978?searchValue=&page=1",
@@ -28,6 +38,26 @@
       "category": "",
       "date": "2026-12-16",
       "url": "https://ads.naver.com/notice/36138?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "68243f63ce3f6b6a54ce",
+      "title": "[디스플레이 광고] 스마트채널 이미지 배너(750×280) 소재 노출 종료 안내 new 전체 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36113?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "4c723f9c729d23944a48",
+      "title": "[안내] 네이버 메인 우리동네판 종료에 따른 지역소상공인광고 노출 지면 변경 안내 new 전체 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36144?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -73,11 +103,31 @@
     },
     {
       "platform": "NAVER",
+      "id": "85e518c7e4599c49aeb0",
+      "title": "[쇼핑검색광고/ADVoost 쇼핑] 네이버 홈삼선 확장영역 지면 노출 확대 new 전체 2026-12-14",
+      "category": "",
+      "date": "2026-12-14",
+      "url": "https://ads.naver.com/notice/36064?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
       "id": "ef9653b46944d91b6b60",
       "title": "플레이스검색광고 자동차 정비소 특화 목록 신규 노출 안내 new 검색광고 2026-12-10",
       "category": "",
       "date": "2026-12-10",
       "url": "https://ads.naver.com/notice/35833?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "e5dbe55129b65ea1abbb",
+      "title": "파워링크 파비콘 UI 변경 테스트 안내 전체 2026-12-10",
+      "category": "",
+      "date": "2026-12-10",
+      "url": "https://ads.naver.com/notice/35996?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -98,6 +148,16 @@
       "category": "",
       "date": "2026-12-10",
       "url": "https://ads.naver.com/notice/35833?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "b45811cb221ebb2176b0",
+      "title": "(수정) [ADVoost 쇼핑/쇼핑검색광고] 네이버플러스 스토어 검색결과 및 모바일 통합검색 '멤버십 혜택 블록' 신규 광고 영역 노출 안내 전체 2026-12-10",
+      "category": "",
+      "date": "2026-12-10",
+      "url": "https://ads.naver.com/notice/35672?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -145,6 +205,16 @@
       "platform": "NAVER",
       "id": "993d6852b4ec542b0fa6",
       "title": "중요 애즈 어시스턴트, 성과 조회부터 원인 분석·개선 제안까지 기능 확대 안내 공통 2026-12-09",
+      "category": "",
+      "date": "2026-12-09",
+      "url": "https://ads.naver.com/notice/35979?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "8cc7299e754134f48a20",
+      "title": "중요 애즈 어시스턴트, 성과 조회부터 원인 분석·개선 제안까지 기능 확대 안내 전체 2026-12-09",
       "category": "",
       "date": "2026-12-09",
       "url": "https://ads.naver.com/notice/35979?searchValue=&page=1",
@@ -6206,26 +6276,26 @@
     "NAVER": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-18T13:35:52.291789+09:00",
-      "last_success": "2026-12-18T13:35:52.291789+09:00"
+      "checked_at": "2026-12-18T20:05:59.787708+09:00",
+      "last_success": "2026-12-18T20:05:59.787708+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-18T13:42:38.382787+09:00",
-      "last_success": "2026-12-18T13:42:38.382787+09:00"
+      "checked_at": "2026-12-18T20:12:51.595426+09:00",
+      "last_success": "2026-12-18T20:12:51.595426+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-18T13:42:42.234054+09:00",
-      "last_success": "2026-12-18T13:42:42.234054+09:00"
+      "checked_at": "2026-12-18T20:12:55.098279+09:00",
+      "last_success": "2026-12-18T20:12:55.098279+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-18T13:42:45.343495+09:00",
-      "last_success": "2026-12-18T13:42:45.343495+09:00"
+      "checked_at": "2026-12-18T20:12:58.518143+09:00",
+      "last_success": "2026-12-18T20:12:58.518143+09:00"
     },
     "KAKAO": {
       "mode": "manual",
