@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-21 21:58:19 KST",
+  "updated_at": "2026-12-22 15:05:38 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "119ce3f920540f451092",
+      "title": "중요 신제품검색광고 2027년 설 연휴로 인한 입/낙찰 일정 변경 안내 (8/9/10 회차) new 검색광고 2026-12-22",
+      "category": "",
+      "date": "2026-12-22",
+      "url": "https://ads.naver.com/notice/36256?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "7c380301542cff124ec1",
@@ -6315,27 +6325,27 @@
   "source_status": {
     "NAVER": {
       "ok": true,
-      "count": 13,
-      "checked_at": "2026-12-21T21:50:21.833733+09:00",
-      "last_success": "2026-12-21T21:50:21.833733+09:00"
+      "count": 14,
+      "checked_at": "2026-12-22T14:58:55.729756+09:00",
+      "last_success": "2026-12-22T14:58:55.729756+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-21T21:58:13.725427+09:00",
-      "last_success": "2026-12-21T21:58:13.725427+09:00"
+      "checked_at": "2026-12-22T15:05:31.534322+09:00",
+      "last_success": "2026-12-22T15:05:31.534322+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-21T21:58:16.238668+09:00",
-      "last_success": "2026-12-21T21:58:16.238668+09:00"
+      "checked_at": "2026-12-22T15:05:35.189560+09:00",
+      "last_success": "2026-12-22T15:05:35.189560+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-21T21:58:19.565990+09:00",
-      "last_success": "2026-12-21T21:58:19.565990+09:00"
+      "checked_at": "2026-12-22T15:05:38.253162+09:00",
+      "last_success": "2026-12-22T15:05:38.253162+09:00"
     },
     "KAKAO": {
       "mode": "manual",
