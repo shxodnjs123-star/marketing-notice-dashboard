@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 21:39:52 KST",
+  "updated_at": "2026-12-23 14:28:37 KST",
   "notices": [
     {
       "platform": "NAVER",
@@ -63,6 +63,16 @@
     },
     {
       "platform": "NAVER",
+      "id": "aa8990b1783eb8dd2e6a",
+      "title": "(복구완료 / 수정2)일부 파워링크 광고 노출 오류 안내 검색광고 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36151?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
       "id": "6f883cd5fdb9c526de72",
       "title": "[디스플레이 광고] 쇼핑 고객 확장 캠페인 네이티브 이미지 소재 운영 종료 예정 및 다이내믹 소재 전환 안내 new 디스플레이 광고 2026-12-16",
       "category": "",
@@ -88,6 +98,16 @@
       "category": "",
       "date": "2026-12-16",
       "url": "https://ads.naver.com/notice/36144?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "437f86f928a05c3ee642",
+      "title": "[디스플레이 광고] 스마트채널 이미지 배너(750×280) 소재 노출 종료 안내 전체 2026-12-16",
+      "category": "",
+      "date": "2026-12-16",
+      "url": "https://ads.naver.com/notice/36113?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -6326,26 +6346,26 @@
     "NAVER": {
       "ok": true,
       "count": 14,
-      "checked_at": "2026-12-22T21:32:29.460364+09:00",
-      "last_success": "2026-12-22T21:32:29.460364+09:00"
+      "checked_at": "2026-12-23T14:20:35.148263+09:00",
+      "last_success": "2026-12-23T14:20:35.148263+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-22T21:39:45.969741+09:00",
-      "last_success": "2026-12-22T21:39:45.969741+09:00"
+      "checked_at": "2026-12-23T14:28:30.580303+09:00",
+      "last_success": "2026-12-23T14:28:30.580303+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-22T21:39:48.976579+09:00",
-      "last_success": "2026-12-22T21:39:48.976579+09:00"
+      "checked_at": "2026-12-23T14:28:33.558592+09:00",
+      "last_success": "2026-12-23T14:28:33.558592+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-22T21:39:52.379558+09:00",
-      "last_success": "2026-12-22T21:39:52.379558+09:00"
+      "checked_at": "2026-12-23T14:28:37.682941+09:00",
+      "last_success": "2026-12-23T14:28:37.682941+09:00"
     },
     "KAKAO": {
       "mode": "manual",
