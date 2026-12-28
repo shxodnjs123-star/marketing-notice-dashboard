@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 14:31:33 KST",
+  "updated_at": "2026-12-28 23:10:04 KST",
   "notices": [
     {
       "platform": "NAVER",
@@ -23,6 +23,16 @@
     },
     {
       "platform": "NAVER",
+      "id": "f3a12f2b253d9d91788b",
+      "title": "27년 설+세일 N레벨업 프로모션 안내 프로모션(이벤트) 2026-12-21",
+      "category": "",
+      "date": "2026-12-21",
+      "url": "https://ads.naver.com/notice/36217?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
       "id": "7c380301542cff124ec1",
       "title": "27년 설+세일 N레벨업 프로모션 안내 new 프로모션(이벤트) 2026-12-21",
       "category": "",
@@ -35,6 +45,16 @@
       "platform": "NAVER",
       "id": "6aaecce2050a140127a6",
       "title": "네이버 '신제품검색' 202703회차 4개 키워드그룹 추가 안내 new 검색광고 2026-12-21",
+      "category": "",
+      "date": "2026-12-21",
+      "url": "https://ads.naver.com/notice/36237?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "5888202f429c4989aba4",
+      "title": "네이버 '신제품검색' 202703회차 4개 키워드그룹 추가 안내 검색광고 2026-12-21",
       "category": "",
       "date": "2026-12-21",
       "url": "https://ads.naver.com/notice/36237?searchValue=&page=1",
@@ -6386,26 +6406,26 @@
     "NAVER": {
       "ok": true,
       "count": 14,
-      "checked_at": "2026-12-28T14:24:23.075842+09:00",
-      "last_success": "2026-12-28T14:24:23.075842+09:00"
+      "checked_at": "2026-12-28T23:02:15.085473+09:00",
+      "last_success": "2026-12-28T23:02:15.085473+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-28T14:31:25.300917+09:00",
-      "last_success": "2026-12-28T14:31:25.300917+09:00"
+      "checked_at": "2026-12-28T23:09:56.826635+09:00",
+      "last_success": "2026-12-28T23:09:56.826635+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-28T14:31:29.728929+09:00",
-      "last_success": "2026-12-28T14:31:29.728929+09:00"
+      "checked_at": "2026-12-28T23:10:00.803285+09:00",
+      "last_success": "2026-12-28T23:10:00.803285+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-28T14:31:33.030249+09:00",
-      "last_success": "2026-12-28T14:31:33.030249+09:00"
+      "checked_at": "2026-12-28T23:10:04.178747+09:00",
+      "last_success": "2026-12-28T23:10:04.178747+09:00"
     },
     "KAKAO": {
       "mode": "manual",
