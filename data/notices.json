@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-28 23:10:04 KST",
+  "updated_at": "2026-12-29 15:35:23 KST",
   "notices": [
+    {
+      "platform": "NAVER",
+      "id": "5a5c1a57ec0bceb654dc",
+      "title": "2026년 12월 세무일자의 세금계산서 발행일 안내 new 전체 2026-12-29",
+      "category": "",
+      "date": "2026-12-29",
+      "url": "https://ads.naver.com/notice/36352?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "45c36a0ed7d015a1499b",
@@ -8,6 +18,16 @@
       "category": "",
       "date": "2026-12-23",
       "url": "https://ads.naver.com/notice/36188?searchValue=&page=1",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "NAVER",
+      "id": "67d1d061efe348a61405",
+      "title": "중요 신제품검색광고 2027년 설 연휴로 인한 입/낙찰 일정 변경 안내 (8/9/10 회차) 검색광고 2026-12-22",
+      "category": "",
+      "date": "2026-12-22",
+      "url": "https://ads.naver.com/notice/36256?searchValue=&page=1",
       "read": false,
       "important": false
     },
@@ -6406,26 +6426,26 @@
     "NAVER": {
       "ok": true,
       "count": 14,
-      "checked_at": "2026-12-28T23:02:15.085473+09:00",
-      "last_success": "2026-12-28T23:02:15.085473+09:00"
+      "checked_at": "2026-12-29T15:27:31.089091+09:00",
+      "last_success": "2026-12-29T15:27:31.089091+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-28T23:09:56.826635+09:00",
-      "last_success": "2026-12-28T23:09:56.826635+09:00"
+      "checked_at": "2026-12-29T15:35:16.329821+09:00",
+      "last_success": "2026-12-29T15:35:16.329821+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-28T23:10:00.803285+09:00",
-      "last_success": "2026-12-28T23:10:00.803285+09:00"
+      "checked_at": "2026-12-29T15:35:20.164198+09:00",
+      "last_success": "2026-12-29T15:35:20.164198+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-28T23:10:04.178747+09:00",
-      "last_success": "2026-12-28T23:10:04.178747+09:00"
+      "checked_at": "2026-12-29T15:35:23.660515+09:00",
+      "last_success": "2026-12-29T15:35:23.660515+09:00"
     },
     "KAKAO": {
       "mode": "manual",
