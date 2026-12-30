@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-29 22:33:54 KST",
+  "updated_at": "2026-12-30 14:43:08 KST",
   "notices": [
+    {
+      "platform": "REPORT",
+      "id": "fd3c962280938d5c7129",
+      "title": "2027 디지털 미디어 마일스톤",
+      "publisher": "메조미디어",
+      "category": "마케팅 리포트",
+      "date": "2026-12-30",
+      "url": "https://cdn.cjmezzomedia.com/attach-file/insight-m/2027_DigitalMedia_Milestone_20261230104027.pdf",
+      "read": false,
+      "important": false
+    },
+    {
+      "platform": "REPORT",
+      "id": "6f6287e616ec8e858cab",
+      "title": "미디어 뉴스 리포트_27년 1월",
+      "publisher": "메조미디어",
+      "category": "마케팅 리포트",
+      "date": "2026-12-30",
+      "url": "https://cdn.cjmezzomedia.com/attach-file/insight-m/Mezzomedia_Media_Report_01_20261230104334.pdf",
+      "read": false,
+      "important": false
+    },
     {
       "platform": "NAVER",
       "id": "75c2f00d4f1cfe7343a9",
@@ -6436,26 +6458,26 @@
     "NAVER": {
       "ok": true,
       "count": 14,
-      "checked_at": "2026-12-29T22:26:28.736467+09:00",
-      "last_success": "2026-12-29T22:26:28.736467+09:00"
+      "checked_at": "2026-12-30T14:35:04.617927+09:00",
+      "last_success": "2026-12-30T14:35:04.617927+09:00"
     },
     "GOOGLE": {
       "ok": true,
       "count": 386,
-      "checked_at": "2026-12-29T22:33:43.483046+09:00",
-      "last_success": "2026-12-29T22:33:43.483046+09:00"
+      "checked_at": "2026-12-30T14:43:00.267579+09:00",
+      "last_success": "2026-12-30T14:43:00.267579+09:00"
     },
     "META": {
       "ok": true,
       "count": 1,
-      "checked_at": "2026-12-29T22:33:46.721435+09:00",
-      "last_success": "2026-12-29T22:33:46.721435+09:00"
+      "checked_at": "2026-12-30T14:43:04.974239+09:00",
+      "last_success": "2026-12-30T14:43:04.974239+09:00"
     },
     "REPORT": {
       "ok": true,
       "count": 13,
-      "checked_at": "2026-12-29T22:33:54.457609+09:00",
-      "last_success": "2026-12-29T22:33:54.457609+09:00"
+      "checked_at": "2026-12-30T14:43:08.457889+09:00",
+      "last_success": "2026-12-30T14:43:08.457889+09:00"
     },
     "KAKAO": {
       "mode": "manual",
